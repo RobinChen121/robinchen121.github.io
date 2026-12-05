@@ -175,14 +175,6 @@
                                     >Solver</a
                                     >
                                 </li>
-                                <li class="nav-item">
-                                    <a
-                                            class="nav-link"
-                                            href="https://robinchen121.github.io/predictor/"
-                                            target="_blank"
-                                    >Predictor</a
-                                    >
-                                </li>
 
                                 <li class="nav-item dropdown {% if page.title == p.title or has_active_child %}active{% endif %}">
                                     <a
@@ -205,6 +197,12 @@
                                                 href="https://robinchen121.github.io/book-python/"
                                                 target="_blank"
                                         >Book: Python Data Science</a
+                                        >
+                                        <a
+                                                class="nav-link"
+                                                href="https://robinchen121.github.io/predictor/"
+                                                target="_blank"
+                                        >Predictor</a
                                         >
                                         {% for child in p.children %}
                                             {% if child.title == 'divider' %}
