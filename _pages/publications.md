@@ -94,6 +94,7 @@ I regularly review research articles for the academic journals listed below:
 |International Journal of Production Economics (ABS 3)| 1|
 | Computers & Operations Research (ABS 3)                |      2       |
 | Computers & Industrial Engineering (ABS 2)             |      2       |
+| Journal of Combinatorial Optimization (ABS 2)          |      1       |
 | IMA Journal of Management Mathematics (ABS 2)          |      1       |
 | 系统工程理论与实践                                     |      1       |
 
